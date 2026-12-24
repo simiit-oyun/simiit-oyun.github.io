@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><meta name="referrer" content="no-referrer">
+<title>Simiit daveti</title>
+<style>
+body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:linear-gradient(#5fb6ff,#2f7fe0);color:#24324a}
+.k{background:#fff;border-radius:24px;padding:28px 24px;max-width:380px;width:88%;text-align:center;box-shadow:0 10px 30px rgba(0,0,0,.2)}
+h1{margin:0 0 6px;font-size:26px;color:#e8641c}p{margin:8px 0;line-height:1.4}
+.c{font-size:42px;font-weight:900;letter-spacing:6px;color:#e8641c;margin:10px 0}
+a.b{display:block;margin:16px 0 8px;padding:14px;border-radius:16px;background:#ff8a2a;color:#fff;font-weight:800;font-size:18px;text-decoration:none;box-shadow:0 4px 0 #c45f12}
+small{color:#6a7890}
+</style></head><body><div class="k">
+<h1>🥯 Simiit</h1>
+<p id="m">Arkadaşın seni Simiit odasına çağırıyor!</p>
+<div class="c" id="c"></div>
+<a class="b" id="ac" href="#">Oyunu aç</a>
+<p><small id="s">Oyun yüklü değilse önce Google Play'den indir, sonra bu bağlantıya tekrar dokun ya da oyunda 🌐 İnternetten oyna bölümüne bu kodu yaz.</small></p>
+</div>
+<script>
+(function(){var k=(new URLSearchParams(location.search).get('k')||'').replace(/\D/g,'');
+if(!/^\d{6}$/.test(k)){document.getElementById('m').textContent='Bu davet bağlantısı eksik.';document.getElementById('ac').style.display='none';return}
+document.getElementById('c').textContent=k;
+document.getElementById('ac').href='intent://simiit-oyun.github.io/d/?k='+k+'#Intent;scheme=https;package=com.simiit.game.cevrimici;end';})();
+</script></body></html>

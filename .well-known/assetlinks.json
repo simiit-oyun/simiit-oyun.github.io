@@ -1,0 +1,26 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.simiit.game",
+      "sha256_cert_fingerprints": [
+        "DC:34:C6:63:9E:5F:A6:DC:33:24:4D:D9:B5:60:08:70:3F:6E:BF:3C:97:51:85:22:26:DE:FA:53:CF:58:20:01"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.simiit.game.cevrimici",
+      "sha256_cert_fingerprints": [
+        "DC:34:C6:63:9E:5F:A6:DC:33:24:4D:D9:B5:60:08:70:3F:6E:BF:3C:97:51:85:22:26:DE:FA:53:CF:58:20:01"
+      ]
+    }
+  }
+]
